@@ -1,5 +1,5 @@
 <?php
-const TIMEOUT = 15;   // 15 minit, dalam saat
+const TIMEOUT = 900;   // 15 minit, dalam saat
 date_default_timezone_set('Asia/Kuala_Lumpur');
 
 // Kuki sesi yang selamat
